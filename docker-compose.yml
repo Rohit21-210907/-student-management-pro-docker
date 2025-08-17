@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  sms-app:
+    build: .
+    container_name: student_management
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+      - ./private_uploads:/app/private_uploads
+    env_file:
+      - .env
+    restart: always

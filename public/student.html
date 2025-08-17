@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Student Portal</title></head>
+<body>
+  <h2>Student Upload</h2>
+  <form id="f" method="post" enctype="multipart/form-data" action="/students/upload">
+    <input name="class" placeholder="Class" required /><br/>
+    <input name="roll_no" placeholder="Roll No" required /><br/>
+    <input name="reg_no" placeholder="Registration No" required /><br/>
+    <input name="year" placeholder="Year" required /><br/>
+    <input type="file" name="document" /><br/>
+    <button type="submit">Upload</button>
+  </form>
+  <p>NOTE: This HTML posts directly to the backend and requires a valid Authorization header (Bearer token) for /students/upload in real usage.</p>
+</body>
+</html>
